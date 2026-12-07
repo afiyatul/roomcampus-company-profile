@@ -12,7 +12,7 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-  <!-- NAVBAR -->
+  <!-- NAVBAR (Tanpa tombol ganda Buka Aplikasi) -->
   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5">
@@ -26,17 +26,9 @@
         <a href="#tentang" class="hover:text-blue-600 transition">Tentang</a>
         <a href="#fitur" class="hover:text-blue-600 transition">Fitur</a>
         <a href="#cara-kerja" class="hover:text-blue-600 transition">Cara Kerja</a>
-        <a href="#paket" class="hover:text-blue-600 transition">Paket Layanan</a>
+        <a href="#model-bisnis" class="hover:text-blue-600 transition">Model Bisnis</a>
         <a href="#tim" class="hover:text-blue-600 transition">Tim Kami</a>
       </nav>
-
-      <div class="flex items-center gap-3">
-        <!-- GANTI href="#" DENGAN LINK VERCEL APLIKASI UTAMA KELOMPOKMU NANTI -->
-        <a href="https://roomcampus-app.vercel.app" target="_blank"
-           class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition">
-          Buka Aplikasi
-        </a>
-      </div>
     </div>
   </header>
 
@@ -54,7 +46,7 @@
           Sistem informasi peminjaman dan manajemen ruangan kampus terpusat untuk mahasiswa, pengurus Ormawa/UKM, serta bagian Sarana dan Prasarana (Sarpras).
         </p>
         <div class="flex flex-wrap gap-3 pt-2">
-          <!-- GANTI href DENGAN LINK VERCEL APLIKASI UTAMA -->
+          <!-- GANTI href DENGAN LINK VERCEL APLIKASI UTAMA KELOMPOKMU -->
           <a href="https://roomcampus-app.vercel.app" target="_blank"
              class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl shadow-md shadow-blue-600/20 transition">
             Mulai Pinjam Ruang
@@ -263,49 +255,45 @@
     </div>
   </section>
 
-  <!-- PAKET LAYANAN & KEUNGGULAN (REVENUE STREAMS & UNFAIR ADVANTAGE) -->
-  <section id="paket" class="py-20 bg-slate-50">
+  <!-- MODEL BISNIS & KEUNGGULAN KOMPETITIF (Informatif sesuai Lean Canvas) -->
+  <section id="model-bisnis" class="py-20 bg-slate-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <h2 class="text-3xl font-extrabold text-slate-900">Skema Kemitraan Institusi</h2>
-        <p class="mt-3 text-slate-600">Model layanan fleksibel untuk fakultas maupun integrasi penuh tingkat universitas.</p>
+        <h2 class="text-3xl font-extrabold text-slate-900">Model Bisnis & Keunggulan</h2>
+        <p class="mt-3 text-slate-600">Gambaran keberlanjutan platform dan nilai tambah kompetitif RoomCampus bagi institusi pendidikan.</p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
-          <div>
-            <span class="text-xs font-bold text-blue-600 uppercase">Skema SaaS Standar</span>
-            <h3 class="text-2xl font-extrabold text-slate-900 mt-1">Paket Fakultas / Prodi</h3>
-            <p class="text-sm text-slate-600 mt-2">Cocok untuk digitalisasi pengelolaan ruang kelas dan laboratorium di tingkat fakultas.</p>
-            <ul class="mt-6 space-y-3 text-sm text-slate-700">
-              <li>✓ Biaya langganan bulanan atau tahunan</li>
-              <li>✓ Akses penuh untuk seluruh mahasiswa & Ormawa</li>
-              <li>✓ Dashboard verifikasi admin fakultas</li>
-              <li>✓ Rekap data historis pemakaian ruangan</li>
-            </ul>
+        <!-- Sumber Pendapatan (Revenue Streams) -->
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Revenue Streams</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-4">Sumber Pendapatan Platform</h3>
+          <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+            <div>
+              <h4 class="font-bold text-slate-900 mb-1">1. Skema SaaS (Software-as-a-Service)</h4>
+              <p>Model biaya langganan bulanan atau tahunan yang ditujukan bagi institusi perguruan tinggi maupun tingkat fakultas.</p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              <h4 class="font-bold text-slate-900 mb-1">2. Biaya Instalasi & Pelatihan</h4>
+              <p>Layanan penyiapan awal sistem, migrasi serta pengaturan data ruangan kampus, hingga pelatihan penggunaan bagi staf administrasi.</p>
+            </div>
           </div>
-          <a href="https://roomcampus-app.vercel.app" target="_blank"
-             class="mt-8 block text-center bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-xl transition">
-            Coba Demo Sistem
-          </a>
         </div>
 
-        <div class="bg-blue-950 text-white p-8 rounded-2xl shadow-lg flex flex-col justify-between">
-          <div>
-            <span class="text-xs font-bold text-amber-400 uppercase">Integrasi Kelembagaan</span>
-            <h3 class="text-2xl font-extrabold mt-1">Paket Universitas / Enterprise</h3>
-            <p class="text-sm text-blue-200 mt-2">Solusi menyeluruh dengan integrasi resmi bersama Unit IT dan Sarpras kampus.</p>
-            <ul class="mt-6 space-y-3 text-sm text-blue-100">
-              <li>✓ Penyiapan sistem & migrasi data jadwal kuliah</li>
-              <li>✓ Integrasi resmi dengan data internal kampus</li>
-              <li>✓ Pelatihan langsung staf administrasi & Sarpras</li>
-              <li>✓ Dukungan teknis & pemeliharaan jangka panjang</li>
-            </ul>
+        <!-- Keunggulan Kompetitif (Unfair Advantage) -->
+        <div class="bg-blue-950 text-white p-8 rounded-2xl shadow-lg">
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">Unfair Advantage</span>
+          <h3 class="text-xl font-extrabold mt-1 mb-4">Keunggulan Kompetitif</h3>
+          <div class="space-y-4 text-sm text-blue-100 leading-relaxed">
+            <div>
+              <h4 class="font-bold text-white mb-1">1. Integrasi Kelembagaan</h4>
+              <p>Potensi kerja sama eksklusif dan integrasi resmi langsung dengan birokrasi, unit IT, serta data internal ruangan kampus.</p>
+            </div>
+            <div class="pt-3 border-t border-blue-900">
+              <h4 class="font-bold text-white mb-1">2. Data Historis Operasional</h4>
+              <p>Rekam jejak penggunaan ruangan kampus yang tersimpan terpusat dan terstruktur—sulit ditiru oleh aplikasi kalender umum atau grup chat biasa.</p>
+            </div>
           </div>
-          <a href="https://roomcampus-app.vercel.app" target="_blank"
-             class="mt-8 block text-center bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3 rounded-xl transition">
-            Ajukan Demo Kampus
-          </a>
         </div>
       </div>
     </div>
@@ -341,8 +329,8 @@
 
         <div class="p-6 rounded-2xl border border-slate-200 text-center bg-slate-50">
           <div class="w-16 h-16 rounded-full bg-slate-700 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4">TM</div>
-          <h3 class="font-bold text-slate-900">Muhammad Naufal Fadhlil Wafi</h3>
-          <p class="text-xs text-slate-500 mb-2">NIM: 234260055</p>
+          <h3 class="font-bold text-slate-900">Anggota Tim Lainnya</h3>
+          <p class="text-xs text-slate-500 mb-2">NIM: 2340600XX</p>
           <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">
             Frontend / Backend Developer
           </span>
