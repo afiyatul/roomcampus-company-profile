@@ -12,7 +12,7 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-  <!-- NAVBAR (Tanpa tombol ganda Buka Aplikasi) -->
+  <!-- NAVBAR DENGAN HAMBURGER MENU MOBILE -->
   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5">
@@ -22,6 +22,7 @@
         <span class="font-extrabold text-xl tracking-tight text-blue-950">Room<span class="text-blue-600">Campus</span></span>
       </a>
 
+      <!-- Menu Desktop -->
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
         <a href="#tentang" class="hover:text-blue-600 transition">Tentang</a>
         <a href="#fitur" class="hover:text-blue-600 transition">Fitur</a>
@@ -29,6 +30,26 @@
         <a href="#model-bisnis" class="hover:text-blue-600 transition">Model Bisnis</a>
         <a href="#tim" class="hover:text-blue-600 transition">Tim Kami</a>
       </nav>
+
+      <!-- Tombol Garis 3 (Khusus Mode Mobile) -->
+      <button id="mobile-menu-btn" type="button" aria-label="Buka Menu"
+              class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#tentang" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-600 transition">Tentang</a>
+      <a href="#fitur" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-600 transition">Fitur</a>
+      <a href="#cara-kerja" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-600 transition">Cara Kerja</a>
+      <a href="#model-bisnis" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-600 transition">Model Bisnis</a>
+      <a href="#tim" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-600 transition">Tim Kami</a>
     </div>
   </header>
 
@@ -46,7 +67,6 @@
           Sistem informasi peminjaman dan manajemen ruangan kampus terpusat untuk mahasiswa, pengurus Ormawa/UKM, serta bagian Sarana dan Prasarana (Sarpras).
         </p>
         <div class="flex flex-wrap gap-3 pt-2">
-  
           <a href="https://roomcampus.vercel.app" target="_blank"
              class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl shadow-md shadow-blue-600/20 transition">
             Mulai Pinjam Ruang
@@ -307,7 +327,6 @@
         <p class="mt-3 text-slate-600">Dikembangkan oleh mahasiswa Teknik Informatika Universitas Al-Ghifari untuk mata kuliah Kewirausahaan.</p>
       </div>
 
-      <!-- SILAKAN SESUAIKAN NAMA, NIM, DAN PERAN ANGGOTA KELOMPOK DI BAWAH INI -->
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <div class="p-6 rounded-2xl border border-slate-200 text-center bg-slate-50">
           <div class="w-16 h-16 rounded-full bg-blue-900 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4">AM</div>
@@ -328,7 +347,7 @@
         </div>
 
         <div class="p-6 rounded-2xl border border-slate-200 text-center bg-slate-50">
-          <div class="w-16 h-16 rounded-full bg-slate-700 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4">TM</div>
+          <div class="w-16 h-16 rounded-full bg-slate-700 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4">MN</div>
           <h3 class="font-bold text-slate-900">Muhammad Naufal Fadhlil Wafi</h3>
           <p class="text-xs text-slate-500 mb-2">NIM: 234260055</p>
           <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">
@@ -347,6 +366,31 @@
       <div class="text-xs text-blue-300">&copy; 2026 RoomCampus Team</div>
     </div>
   </footer>
+
+  <!-- SCRIPT TOGGLE MENU MOBILE -->
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconHamburger = document.getElementById('icon-hamburger');
+    const iconClose = document.getElementById('icon-close');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function toggleMenu() {
+      mobileMenu.classList.toggle('hidden');
+      iconHamburger.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    }
+
+    menuBtn.addEventListener('click', toggleMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) {
+          toggleMenu();
+        }
+      });
+    });
+  </script>
 
 </body>
 </html>
